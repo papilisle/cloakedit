@@ -41,8 +41,8 @@
       readPreference();
       applyPalette();
     </script>
-    <link rel="stylesheet" href="site.css?v=1" />
-    <script defer src="site.js?v=1"></script>
+    <link rel="stylesheet" href="site.css?v=2" />
+    <script defer src="site.js?v=2"></script>
   </head>
   <body id="top">
     <header class="wrap">
@@ -118,7 +118,7 @@
               分享照片和视频前，遮住人脸、车牌和敏感文字，清除照片里的位置信息。所有处理都在你的 iPhone 上完成。
             </p>
             <a class="action" href="#features"
-              ><span lang="en">See what it does</span><span lang="zh">了解功能</span>
+              ><span lang="en">View screenshots</span><span lang="zh">查看应用截图</span>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" /></svg>
             </a>
             <p class="release">
@@ -126,120 +126,422 @@
               ><span lang="zh">支持 iPhone · iOS 18 或更高版本 · 无需注册</span>
             </p>
           </div>
-          <div class="photo" role="img" aria-labelledby="photo-en photo-zh">
-            <span class="sr-only" id="photo-en" lang="en"
-              >Illustration: a street photo with the person’s face and the car’s license plate masked</span
-            >
-            <span class="sr-only" id="photo-zh" lang="zh">示意图：街景照片中的人脸和车牌已被遮挡</span>
-            <div class="wall"></div>
-            <div class="window"></div>
-            <div class="person"><div class="body"></div><div class="face"></div></div>
-            <div class="car"><div class="cabin"></div><div class="chassis"><div class="plate"></div></div><i class="wheel left"></i><i class="wheel right"></i></div>
-            <span class="tag face-tag" aria-hidden="true"
-              ><span lang="en">Face</span><span lang="zh">人脸</span></span
-            >
-            <span class="tag plate-tag" aria-hidden="true"
-              ><span lang="en">License plate</span><span lang="zh">车牌</span></span
-            >
-            <span class="tag gps-tag" aria-hidden="true"
-              ><span lang="en">Location removed</span><span lang="zh">已清除位置</span></span
-            >
+          <div class="phones">
+            <a
+              class="preview face-editor"
+              lang="en"
+              href="assets/screens/en-face-editor.webp"
+              aria-label="Enlarge Café photo with both faces blurred"
+              ><img
+                src="assets/screens/en-face-editor.webp"
+                alt="Café photo with both faces blurred"
+                width="880"
+                height="1912"
+                loading="lazy"
+                fetchpriority="high" /></a
+              ><a
+              class="preview face-editor"
+              lang="zh"
+              href="assets/screens/zh-face-editor.webp"
+              aria-label="放大查看咖啡馆照片中两张人脸已模糊"
+              ><img
+                src="assets/screens/zh-face-editor.webp"
+                alt="咖啡馆照片中两张人脸已模糊"
+                width="880"
+                height="1912"
+                loading="lazy"
+                fetchpriority="high" /></a
+              ><a
+              class="preview video-timeline"
+              lang="en"
+              href="assets/screens/en-video-timeline.webp"
+              aria-label="Enlarge Video editor with face and license plate tracks on the timeline"
+              ><img
+                src="assets/screens/en-video-timeline.webp"
+                alt="Video editor with face and license plate tracks on the timeline"
+                width="880"
+                height="1912"
+                loading="lazy"
+                fetchpriority="high" /></a
+              ><a
+              class="preview video-timeline"
+              lang="zh"
+              href="assets/screens/zh-video-timeline.webp"
+              aria-label="放大查看视频编辑器，时间线上有人脸和车牌的遮挡轨道"
+              ><img
+                src="assets/screens/zh-video-timeline.webp"
+                alt="视频编辑器，时间线上有人脸和车牌的遮挡轨道"
+                width="880"
+                height="1912"
+                loading="lazy"
+                fetchpriority="high" /></a
+              >
           </div>
         </div>
       </section>
-
-      <section class="wrap features" id="features">
-        <p class="kicker"><span lang="en">Features</span><span lang="zh">功能</span></p>
-        <h2 lang="en">Check before you share</h2>
-        <h2 lang="zh">分享之前，先检查一遍</h2>
-        <p lang="en">
-          CloakEdit suggests what to cover, and you decide. Review every mask and export a copy. Your originals
-          stay unchanged.
-        </p>
-        <p lang="zh">匿影先给出遮挡建议，由你决定遮哪些。逐项复核后再导出副本，原片保持不变。</p>
-        <div class="cards">
-          <article class="card">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="2" y="4" width="20" height="16" rx="3" />
-              <circle cx="9" cy="10" r="2.5" />
-              <path d="M2 17l5-4 4 3 4-5 7 6" />
-            </svg>
-            <h3><span lang="en">Photos</span><span lang="zh">照片</span></h3>
-            <p lang="en">
-              Find faces, license plates, ID numbers, QR codes and other private text automatically, or tap a person
-              or object to select it. Cover them with blur, mosaic, a solid color or an emoji, then fine-tune with a
-              brush or shapes.
-            </p>
-            <p lang="zh">
-              自动找出人脸、车牌、证件号码、二维码和其他敏感文字，也可以点一下人物或物品直接选中。用模糊、马赛克、实色或表情遮住，再用画笔和形状细调。
-            </p>
-            <ul lang="en">
-              <li>View EXIF details and remove location data from the copy</li>
-              <li>Add a text or logo watermark</li>
-              <li>Edit several photos and sync masks for the same subject</li>
-            </ul>
-            <ul lang="zh">
-              <li>查看 EXIF 信息，从副本中清除位置</li>
-              <li>添加文字或标志水印</li>
-              <li>多张照片一起编辑，同一主体的遮挡可跨图同步</li>
-            </ul>
-          </article>
-          <article class="card">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="2" y="5" width="15" height="14" rx="3" />
-              <path d="m17 10 5-3v10l-5-3" />
-            </svg>
-            <h3><span lang="en">Videos</span><span lang="zh">视频</span></h3>
-            <p lang="en">
-              Scan a whole video for faces, plates and text. Masks follow people and objects as they move, and you
-              can adjust each track on the timeline.
-            </p>
-            <p lang="zh">全片扫描人脸、车牌和文字，遮挡会跟着人物和物体移动。每条轨道都可以在时间线上调整。</p>
-            <ul lang="en">
-              <li>Get a reminder about parts that haven’t been scanned yet</li>
-              <li>Track a mask you drew yourself</li>
-              <li>Export MP4, MOV, GIF or Live Photos</li>
-            </ul>
-            <ul lang="zh">
-              <li>还没扫描到的片段会提醒你检查</li>
-              <li>手动画的遮挡也能跟随物体移动</li>
-              <li>导出 MP4、MOV、GIF 或实况照片</li>
-            </ul>
-          </article>
-          <article class="card">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <rect x="3" y="3" width="8" height="8" rx="2" />
-              <rect x="13" y="3" width="8" height="8" rx="2" />
-              <rect x="3" y="13" width="8" height="8" rx="2" />
-              <path d="m14 17 2 2 4-4" />
-            </svg>
-            <h3><span lang="en">Frames from video</span><span lang="zh">视频抽帧</span></h3>
-            <p lang="en">
-              Jump to the next sharp frame, or pick frames by count, interval or scene. Skip blinks and
-              near-duplicates, then export masked JPEGs.
-            </p>
-            <p lang="zh">一键跳到下一张清晰画面，也可以按张数、间隔或场景批量选帧，过滤闭眼和相似画面，再导出已遮挡的 JPEG。</p>
-          </article>
-          <article class="card">
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <circle cx="12" cy="8" r="4" />
-              <path d="M4 21a8 8 0 0 1 16 0" />
-              <rect x="15" y="13" width="7" height="6" rx="1.5" />
-              <path d="M16.5 13v-1.5a2 2 0 0 1 4 0V13" />
-            </svg>
-            <h3><span lang="en">People you choose</span><span lang="zh">记住的人物</span></h3>
-            <p lang="en">
-              Always show yourself, always mask a child. With their permission, save a face template so new scans
-              follow your choice. It stays in this iPhone’s Keychain, and no photo is saved with it.
-            </p>
-            <p lang="zh">
-              自己总是保留，孩子总是遮住。征得本人同意后保存人脸特征，之后扫描会按你的偏好处理。特征只保存在这台
-              iPhone 的钥匙串中，不另存照片。
-            </p>
-          </article>
+      <div class="wrap tour" id="features">
+        <div class="tour-menu">
+          <p class="kicker">
+            <span lang="en">Features &amp; screenshots</span><span lang="zh">功能与截图</span>
+          </p>
+          <div class="topics">
+            <a href="#photos"><span lang="zh">照片</span><span lang="en">Photos</span> <span aria-hidden="true">↓</span></a>
+            <a href="#faces"><span lang="zh">人脸与位置</span><span lang="en">Faces</span> <span aria-hidden="true">↓</span></a>
+            <a href="#videos"><span lang="zh">视频与抽帧</span><span lang="en">Videos</span> <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
+        <p class="tour-note" lang="zh">点开截图查看细节。图中使用的是示例照片。</p>
+        <p class="tour-note" lang="en">Tap any screenshot to enlarge it. All screenshots use sample photos.</p>
+        <section id="photos">
+          <h2 lang="zh">分享照片前，先检查一遍</h2>
+          <h2 lang="en">Check a photo before you share it</h2>
+          <p lang="zh">快递单、截图、证件照，随手一拍就可能露出姓名和地址。匿影先给出遮挡建议，由你决定遮哪些，再导出副本，原片保持不变。</p>
+          <p lang="en">
+            A parcel label or a screenshot can reveal a name and an address. CloakEdit suggests what to cover, you
+            decide, and you export a copy. Your original stays unchanged.
+          </p>
+          <div class="gallery">
+            <article>
+              <a
+                class="preview photo-scan"
+                lang="en"
+                href="assets/screens/en-photo-scan.webp"
+                aria-label="Enlarge Scan of a parcel label that found a QR code and sensitive text"
+                ><img
+                  src="assets/screens/en-photo-scan.webp"
+                  alt="Scan of a parcel label that found a QR code and sensitive text"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview photo-scan"
+                lang="zh"
+                href="assets/screens/zh-photo-scan.webp"
+                aria-label="放大查看扫描快递单，找到二维码和敏感文字"
+                ><img
+                  src="assets/screens/zh-photo-scan.webp"
+                  alt="扫描快递单，找到二维码和敏感文字"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Find what to hide</span><span lang="zh">找出要遮的内容</span></h3>
+                <p lang="en">
+                  An on-device scan finds QR codes, barcodes and text. Sensitive text is selected for you, and ordinary text is left up to you.
+                </p>
+                <p lang="zh">
+                  在本机扫描一遍，二维码、条码和文字都会列出来。敏感文字默认勾选，普通文字由你决定。
+                </p>
+              </div>
+            </article>
+            <article>
+              <a
+                class="preview scan-list"
+                lang="en"
+                href="assets/screens/en-scan-list.webp"
+                aria-label="Enlarge Sensitive text list showing a name and an address with the reason for each"
+                ><img
+                  src="assets/screens/en-scan-list.webp"
+                  alt="Sensitive text list showing a name and an address with the reason for each"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview scan-list"
+                lang="zh"
+                href="assets/screens/zh-scan-list.webp"
+                aria-label="放大查看敏感文字列表，显示姓名、地址及识别原因"
+                ><img
+                  src="assets/screens/zh-scan-list.webp"
+                  alt="敏感文字列表，显示姓名、地址及识别原因"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">See why it was flagged</span><span lang="zh">看清为什么要遮</span></h3>
+                <p lang="en">
+                  Each item shows the text that was found and why it was flagged, such as a name or an address. Uncheck anything you want to keep.
+                </p>
+                <p lang="zh">
+                  每一项都写明识别到的文字和原因，比如姓名、地址。想保留的取消勾选就行。
+                </p>
+              </div>
+            </article>
+            <article>
+              <a
+                class="preview photo-editor"
+                lang="en"
+                href="assets/screens/en-photo-editor.webp"
+                aria-label="Enlarge Parcel label with the address and codes covered"
+                ><img
+                  src="assets/screens/en-photo-editor.webp"
+                  alt="Parcel label with the address and codes covered"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview photo-editor"
+                lang="zh"
+                href="assets/screens/zh-photo-editor.webp"
+                aria-label="放大查看快递单上的地址和条码已被遮住"
+                ><img
+                  src="assets/screens/zh-photo-editor.webp"
+                  alt="快递单上的地址和条码已被遮住"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Cover it your way</span><span lang="zh">想怎么遮就怎么遮</span></h3>
+                <p lang="en">
+                  Use a solid fill, blur or mosaic. Add more with Magic select, a brush or shapes, then export a copy.
+                </p>
+                <p lang="zh">
+                  纯色、模糊、马赛克任你选。还可以用魔法选中、画笔和形状补充遮挡，然后导出副本。
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="faces">
+          <p class="kicker"><span lang="zh">人脸与位置</span><span lang="en">Faces &amp; location</span></p>
+          <h2 lang="zh">别人的脸，你的位置，都藏好</h2>
+          <h2 lang="en">Hide their faces and your location</h2>
+          <p lang="zh">合照里的朋友不想露脸？照片里藏着家的坐标？分享前一并处理。</p>
+          <p lang="en">
+            A friend who’d rather not be seen, or coordinates that lead to your home? Take care of both before you share.
+          </p>
+          <div class="gallery">
+            <article>
+              <a
+                class="preview face-editor"
+                lang="en"
+                href="assets/screens/en-face-editor.webp"
+                aria-label="Enlarge Café photo with both faces blurred"
+                ><img
+                  src="assets/screens/en-face-editor.webp"
+                  alt="Café photo with both faces blurred"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview face-editor"
+                lang="zh"
+                href="assets/screens/zh-face-editor.webp"
+                aria-label="放大查看咖啡馆照片中两张人脸已模糊"
+                ><img
+                  src="assets/screens/zh-face-editor.webp"
+                  alt="咖啡馆照片中两张人脸已模糊"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Faces, blurred</span><span lang="zh">人脸自动模糊</span></h3>
+                <p lang="en">
+                  Faces are found and covered automatically. Adjust any mask, switch styles or keep a face visible.
+                </p>
+                <p lang="zh">
+                  人脸会被自动找到并遮住。每个遮挡都能调整，也可以换样式或保留某张脸。
+                </p>
+              </div>
+            </article>
+            <article>
+              <a
+                class="preview people"
+                lang="en"
+                href="assets/screens/en-people.webp"
+                aria-label="Enlarge Face preferences keeping one person visible and masking an uncertain match"
+                ><img
+                  src="assets/screens/en-people.webp"
+                  alt="Face preferences keeping one person visible and masking an uncertain match"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview people"
+                lang="zh"
+                href="assets/screens/zh-people.webp"
+                aria-label="放大查看人物偏好：一人总是保留，不确定的匹配保持遮挡"
+                ><img
+                  src="assets/screens/zh-people.webp"
+                  alt="人物偏好：一人总是保留，不确定的匹配保持遮挡"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Remember who to mask</span><span lang="zh">记住要遮的人</span></h3>
+                <p lang="en">
+                  Always show yourself and always mask a child. With their permission, a face template stays in this iPhone’s Keychain, with no photo. Uncertain matches stay masked.
+                </p>
+                <p lang="zh">
+                  自己总是保留，孩子总是遮住。征得本人同意后，人脸特征只保存在这台 iPhone 的钥匙串中，不另存照片。匹配不确定时保持遮挡。
+                </p>
+              </div>
+            </article>
+            <article>
+              <a
+                class="preview photo-exif"
+                lang="en"
+                href="assets/screens/en-photo-exif.webp"
+                aria-label="Enlarge Photo privacy screen removing GPS location fields"
+                ><img
+                  src="assets/screens/en-photo-exif.webp"
+                  alt="Photo privacy screen removing GPS location fields"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview photo-exif"
+                lang="zh"
+                href="assets/screens/zh-photo-exif.webp"
+                aria-label="放大查看照片隐私页，正在清除 GPS 位置信息"
+                ><img
+                  src="assets/screens/zh-photo-exif.webp"
+                  alt="照片隐私页，正在清除 GPS 位置信息"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Remove the location</span><span lang="zh">清除拍摄位置</span></h3>
+                <p lang="en">
+                  GPS location is set to be removed when you export. You can also remove lens, camera and capture time details.
+                </p>
+                <p lang="zh">
+                  导出时默认清除 GPS 位置，镜头、相机参数和拍摄时间也可以一并清除。
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="videos">
+          <p class="kicker"><span lang="zh">视频与抽帧</span><span lang="en">Videos &amp; frames</span></p>
+          <h2 lang="zh">视频里的每一帧，也能遮好</h2>
+          <h2 lang="en">Every frame of a video, covered</h2>
+          <p lang="zh">遮挡会跟着人物和车辆移动。还没扫描到的片段会提醒你检查，导出前不留死角。</p>
+          <p lang="en">
+            Masks follow people and cars as they move. CloakEdit reminds you about parts that haven’t been scanned
+            yet, so nothing slips through before you export.
+          </p>
+          <div class="gallery">
+            <article>
+              <a
+                class="preview video-timeline"
+                lang="en"
+                href="assets/screens/en-video-timeline.webp"
+                aria-label="Enlarge Video editor with face and license plate tracks on the timeline"
+                ><img
+                  src="assets/screens/en-video-timeline.webp"
+                  alt="Video editor with face and license plate tracks on the timeline"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview video-timeline"
+                lang="zh"
+                href="assets/screens/zh-video-timeline.webp"
+                aria-label="放大查看视频编辑器，时间线上有人脸和车牌的遮挡轨道"
+                ><img
+                  src="assets/screens/zh-video-timeline.webp"
+                  alt="视频编辑器，时间线上有人脸和车牌的遮挡轨道"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Tracks on the timeline</span><span lang="zh">时间线上的遮挡轨道</span></h3>
+                <p lang="en">
+                  Each face and license plate gets its own track. Review it, edit keyframes or change its style, then export MP4 or MOV.
+                </p>
+                <p lang="zh">
+                  每张脸、每块车牌都有自己的轨道。逐条检查，调整关键帧或换个样式，再导出 MP4 或 MOV。
+                </p>
+              </div>
+            </article>
+            <article>
+              <a
+                class="preview frames-batch"
+                lang="en"
+                href="assets/screens/en-frames-batch.webp"
+                aria-label="Enlarge Frame export with batch selection by count and the next sharp frame button"
+                ><img
+                  src="assets/screens/en-frames-batch.webp"
+                  alt="Frame export with batch selection by count and the next sharp frame button"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                ><a
+                class="preview frames-batch"
+                lang="zh"
+                href="assets/screens/zh-frames-batch.webp"
+                aria-label="放大查看抽帧导出，按张数批量选帧，并可跳到下一清晰帧"
+                ><img
+                  src="assets/screens/zh-frames-batch.webp"
+                  alt="抽帧导出，按张数批量选帧，并可跳到下一清晰帧"
+                  width="880"
+                  height="1912"
+                  loading="lazy" /></a
+                >
+              <div>
+                <h3><span lang="en">Pick the best frames</span><span lang="zh">挑出好画面</span></h3>
+                <p lang="en">
+                  Jump to the next sharp frame, or add frames by count, interval, best shots or scene. Skip closed eyes and near-duplicates, then export masked JPEGs.
+                </p>
+                <p lang="zh">
+                  一键跳到下一张清晰画面，也能按张数、间隔、自动精选或场景批量选帧，跳过闭眼和相似画面，导出已遮挡的 JPEG。
+                </p>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+      <dialog aria-labelledby="large image-title">
+        <div class="viewer">
+          <img id="large" alt="" />
+          <div class="controls">
+            <button type="button" id="previous">
+              <span lang="zh">上一张</span><span lang="en">Previous</span>
+            </button>
+            <span id="image-title" aria-live="polite"></span>
+            <button type="button" id="next"><span lang="zh">下一张</span><span lang="en">Next</span></button>
+            <button type="button" id="close" autofocus>
+              <span lang="zh">关闭</span><span lang="en">Close</span>
+            </button>
+          </div>
+        </div>
+      </dialog>
+      <section class="wrap more">
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="3" width="18" height="18" rx="3" />
+            <path d="M7 16h6M7 12h10" />
+          </svg>
+          <h3><span lang="en">Watermarks</span><span lang="zh">水印</span></h3>
+          <p lang="en">Add your own text or logo, and save it as a template for next time.</p>
+          <p lang="zh">加上自己的文字或标志，存成模板，下次直接用。</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="4" y="10" width="16" height="11" rx="3" />
+            <path d="M8 10V7a4 4 0 0 1 8 0v3" />
+          </svg>
+          <h3><span lang="en">App lock</span><span lang="zh">应用锁</span></h3>
+          <p lang="en">Open CloakEdit with Face ID, Touch ID or your passcode. It locks again after a minute away.</p>
+          <p lang="zh">用面容 ID、触控 ID 或密码打开匿影，离开 1 分钟后自动上锁。</p>
+        </article>
+        <article>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4M12 3v13m-5-5 5 5 5-5" />
+          </svg>
+          <h3><span lang="en">Full-quality copies</span><span lang="zh">导出不打折</span></h3>
+          <p lang="en">Exports are new copies, with no watermark added and no quality limits. Originals are never changed.</p>
+          <p lang="zh">导出的是新副本，不加水印，不降画质，原片始终不变。</p>
+        </article>
       </section>
-
       <section id="privacy">
         <div class="wrap split">
           <div>

@@ -98,3 +98,38 @@ test("the studio butterfly link appears in the header and footer in both languag
     }
   }
 });
+
+const screens = ["photo-scan", "scan-list", "photo-editor", "face-editor", "people", "photo-exif", "video-timeline", "frames-batch"];
+
+test("each feature links to a real screenshot in both app languages", () => {
+  const tour = home.split('id="features"')[1].split("<dialog ")[0];
+  const links = Array.from(tour.matchAll(/<a\s+([^>]+)>\s*<img\s+([^>]+)\/>/g));
+  assert.equal(links.length, screens.length * 2);
+  for (const screen of screens) {
+    for (const lang of ["en", "zh"]) {
+      const url = "assets/screens/" + lang + "-" + screen + ".webp";
+      assert.ok(
+        links.some(
+          ([, a, img]) =>
+            a.includes('lang="' + lang + '"') && a.includes('href="' + url + '"') && img.includes('src="' + url + '"'),
+        ),
+        url,
+      );
+      const file = readFileSync("docs/" + url);
+      assert.equal(file.toString("ascii", 8, 12), "WEBP");
+      assert.ok(file.length < 300000, url);
+      if (home.includes("data-dark-screens")) {
+        const dark = readFileSync("docs/assets/screens/dark/" + lang + "-" + screen + ".webp");
+        assert.equal(dark.toString("ascii", 8, 12), "WEBP");
+      }
+    }
+  }
+});
+
+test("the screenshot viewer and topic links are in place", () => {
+  assert.match(home, /<dialog /);
+  for (const id of ["photos", "faces", "videos"]) {
+    assert.ok(home.includes('href="#' + id + '"'));
+    assert.ok(home.includes('<section id="' + id + '"'));
+  }
+});
