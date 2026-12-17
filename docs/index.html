@@ -41,7 +41,7 @@
       readPreference();
       applyPalette();
     </script>
-    <link rel="stylesheet" href="site.css?v=2" />
+    <link rel="stylesheet" href="site.css?v=3" />
     <script defer src="site.js?v=2"></script>
   </head>
   <body id="top">
@@ -188,6 +188,7 @@
             <a href="#photos"><span lang="zh">照片</span><span lang="en">Photos</span> <span aria-hidden="true">↓</span></a>
             <a href="#faces"><span lang="zh">人脸与位置</span><span lang="en">Faces</span> <span aria-hidden="true">↓</span></a>
             <a href="#videos"><span lang="zh">视频与抽帧</span><span lang="en">Videos</span> <span aria-hidden="true">↓</span></a>
+            <a href="#advanced"><span lang="zh">高阶功能</span><span lang="en">Advanced</span> <span aria-hidden="true">↓</span></a>
           </div>
         </div>
         <p class="tour-note" lang="zh">点开截图查看细节。图中使用的是示例照片。</p>
@@ -496,6 +497,66 @@
                 </p>
               </div>
             </article>
+          </div>
+        </section>
+        <section id="advanced">
+          <p class="kicker"><span lang="zh">高阶功能</span><span lang="en">Advanced tools</span></p>
+          <h2 lang="zh">整组照片、长视频，也能轻松搞定</h2>
+          <h2 lang="en">Whole albums and long videos, handled</h2>
+          <p lang="zh">一张一张遮太慢？这些工具帮你一次处理更多，同时把每一处细节留给你确认。</p>
+          <p lang="en">
+            Masking one photo at a time takes too long. These tools handle more at once and still leave every
+            detail for you to check.
+          </p>
+          <div class="pro-grid">
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 4 1 3 3 1-3 1-1 3-1-3-3-1 3-1zM4 20l9-9"/></svg>
+            <h3><span lang="en">Magic select</span><span lang="zh">魔法选中</span></h3>
+            <p lang="en">Tap once to mask the exact outline of a face, a whole person or an object, like a phone on a table. Or keep the subject and hide everything behind it.</p>
+            <p lang="zh">点脸选人脸，点衣服选整个人，点手机、凳子就按轮廓选中物品。也可以反过来保留主体、遮住背景。</p>
+            <ul lang="en"><li>Faces, people and objects</li><li>Hide the background in one step</li><li>Review the outline before it’s applied</li></ul>
+            <ul lang="zh"><li>人脸、整个人、任意物品</li><li>一步遮住背景</li><li>先看半透明选区，确认后再遮</li></ul>
+          </article>
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="6" width="13" height="13" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
+            <h3><span lang="en">Many photos at once</span><span lang="zh">多图批量处理</span></h3>
+            <p lang="en">Bring in a whole set from Photos or Files. Mask one subject and sync it to every photo it appears in, then adjust any photo on its own.</p>
+            <p lang="zh">从相册或文件一次选多张。遮好一个主体，就能同步到出现它的其他照片，再逐张微调。</p>
+            <ul lang="en"><li>Batch scanning and editing</li><li>Sync a subject across photos</li><li>Export the whole set together</li></ul>
+            <ul lang="zh"><li>批量扫描与编辑</li><li>同一主体跨图同步遮挡</li><li>整组一次导出</li></ul>
+          </article>
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="m17 10 5-3v10l-5-3"/><circle cx="9.5" cy="12" r="2.5"/></svg>
+            <h3><span lang="en">Whole-video scanning</span><span lang="zh">全片自动扫描</span></h3>
+            <p lang="en">Scan every frame for faces, plates and text, continue or rescan any part, and let a mask follow the object you choose.</p>
+            <p lang="zh">逐帧扫描整段视频里的人脸、车牌和文字，可继续、补扫或重扫，还能让遮挡追踪你指定的物体。</p>
+            <ul lang="en"><li>Track any object</li><li>Merge tracks in batches</li><li>Export GIFs and Live Photos</li></ul>
+            <ul lang="zh"><li>追踪指定物体</li><li>批量合并轨道</li><li>导出 GIF 和实况照片</li></ul>
+          </article>
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><path d="m14 17 2 2 4-4"/></svg>
+            <h3><span lang="en">Smart frame picking</span><span lang="zh">智能选帧</span></h3>
+            <p lang="en">Pull dozens of stills from a video in one go. Pick by count, interval, best shots or scene, and skip closed eyes and near-duplicates.</p>
+            <p lang="zh">一次从视频里挑出几十张好画面。按张数、间隔、自动精选或场景选帧，自动跳过闭眼和相似画面。</p>
+            <ul lang="en"><li>Jump to the next sharp frame</li><li>Up to 300 frames per batch</li><li>Export many masked JPEGs</li></ul>
+            <ul lang="zh"><li>一键跳到下一清晰帧</li><li>每批最多 300 张</li><li>多帧一起导出已遮挡的 JPEG</li></ul>
+          </article>
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+            <h3><span lang="en">People on this device</span><span lang="zh">本机人物</span></h3>
+            <p lang="en">Save who should always be masked and who should stay visible. New photo and video scans follow your choice, and uncertain matches stay masked.</p>
+            <p lang="zh">记住哪些人总是遮挡、哪些人总是保留。之后扫描照片和视频都按你的偏好处理，不确定的匹配保持遮挡。</p>
+            <ul lang="en"><li>Templates stay in this iPhone’s Keychain</li><li>No photo is saved</li><li>Delete anyone at any time</li></ul>
+            <ul lang="zh"><li>特征只存在本机钥匙串</li><li>不另存照片</li><li>随时删除</li></ul>
+          </article>
+          <article class="pro-card">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="m14.5 14.5 6 6M8 10h4M10 8v4"/></svg>
+            <h3><span lang="en">Fine-tuning tools</span><span lang="zh">精细调整</span></h3>
+            <p lang="en">A loupe shows what’s under your finger as you brush, so small details are easy to cover precisely.</p>
+            <p lang="zh">用画笔涂抹时有放大镜显示指尖下的画面，再小的细节也能遮得准。</p>
+            <ul lang="en"><li>Brush, shapes, text and stickers</li><li>Keyframes and track editing for video</li><li>Trim, split, crop, zoom and mute</li></ul>
+            <ul lang="zh"><li>画笔、形状、文字和贴图</li><li>视频关键帧与轨道编辑</li><li>切分、修剪、裁剪、缩放、静音</li></ul>
+          </article>
           </div>
         </section>
       </div>

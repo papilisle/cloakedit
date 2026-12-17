@@ -903,3 +903,52 @@ footer .links {
   flex-wrap: wrap;
   align-items: center;
 }
+.pro-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 24px;
+  margin-top: 36px;
+}
+.pro-card {
+  border-radius: 26px;
+  padding: 30px 30px 26px;
+  background: var(--ice);
+}
+.pro-card:nth-child(3n + 2) {
+  background: var(--mint);
+}
+.pro-card:nth-child(3n) {
+  background: var(--lilac);
+}
+.pro-card svg {
+  width: 30px;
+  color: var(--blue);
+  stroke-width: 1.6;
+}
+.pro-card h3 {
+  margin: 14px 0 8px;
+}
+.pro-card p {
+  font-size: 16px;
+}
+.pro-card ul {
+  margin: 14px 0 0;
+  padding-left: 1.2em;
+  color: var(--ink);
+  font-size: 15px;
+  line-height: 1.8;
+}
+.pro-card li::marker {
+  color: var(--blue);
+}
+@media (max-width: 760px) {
+  .pro-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+    margin-top: 26px;
+  }
+  .pro-card {
+    padding: 24px 22px 20px;
+    border-radius: 18px;
+  }
+}
