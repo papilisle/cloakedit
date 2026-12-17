@@ -14,7 +14,8 @@ There are no install or build steps. Before publishing, open both pages with
    [inherit this domain](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages#using-a-custom-domain-across-multiple-repositories),
    so the site appears at <https://papilisle.com/cloakedit/>.
 2. The repository must be public for Pages on a free plan, and for the public
-   GitHub Issues link to work.
+   GitHub Issues link to work. If the repository is made private, GitHub removes
+   the Pages site; make it public again, then repeat step 1 to turn Pages back on.
 3. Once the deployment finishes, check <https://papilisle.com/cloakedit/> and
    <https://papilisle.com/cloakedit/privacy/>.
 
