@@ -1,0 +1,315 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CloakEdit by Papilisle — Hide faces, plates and text in photos &amp; videos</title>
+    <meta
+      name="description"
+      content="CloakEdit for iPhone covers faces, license plates and private text in photos and videos, and removes location data, all on your device."
+    />
+    <link rel="canonical" href="https://papilisle.com/cloakedit/" />
+    <link rel="icon" href="assets/cloakedit.webp" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      const choice = new URLSearchParams(location.search).get("lang");
+      if (choice === "zh" || (choice !== "en" && navigator.language.startsWith("zh"))) {
+        document.documentElement.lang = "zh";
+        document.title = "轻遮 CloakEdit — 分享照片和视频前，遮住隐私";
+        document.querySelector('meta[name="description"]').content =
+          "轻遮在 iPhone 本机为照片和视频遮挡人脸、车牌和敏感文字，清除位置信息，复核后再导出副本。";
+      }
+
+      // Resolve the shared studio preference before the first paint.
+      const themeKey = "papilisle.theme";
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      let preference;
+      function readPreference() {
+        try {
+          preference = localStorage.getItem(themeKey);
+        } catch {
+          // Storage is optional. Keep any selection made on this page.
+        }
+      }
+      function applyPalette() {
+        const dark = preference === "dark" || (preference !== "light" && systemTheme.matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#0e1126" : "#ffffff";
+        return dark;
+      }
+      readPreference();
+      applyPalette();
+    </script>
+    <link rel="stylesheet" href="site.css?v=1" />
+    <script defer src="site.js?v=1"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="#top"
+        ><img src="assets/cloakedit.webp" width="44" height="44" alt="" /><span>CloakEdit</span></a
+      >
+      <nav>
+        <a href="#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+        <a href="#privacy"><span lang="en">Privacy</span><span lang="zh">隐私</span></a>
+        <a href="#support"><span lang="en">Support</span><span lang="zh">支持</span></a>
+      </nav>
+      <div class="language">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <ellipse cx="12" cy="12" rx="4.5" ry="10" />
+          <path d="M2 12h20" />
+        </svg>
+        <a href="?lang=zh" hreflang="zh" class="switch-zh" lang="zh">中文</a>
+        <a href="?lang=en" hreflang="en" class="switch-en" lang="en">English</a>
+      </div>
+      <button type="button" id="theme" hidden>
+        <span class="sr-only" lang="zh">深色模式</span><span class="sr-only" lang="en">Dark mode</span>
+        <svg class="day" aria-hidden="true" viewBox="0 0 32 32">
+          <path
+            d="M20 3Q12 10 18 18Q23 23 29 20A13 13 0 1 1 20 3Z"
+            fill="#5866f0"
+            stroke="#2f3ab0"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+          />
+          <path d="M24 3Q25 9 30 10Q25 11 24 16Q23 11 18 10Q23 9 24 3" fill="#ffbb17" />
+        </svg>
+        <svg class="night" aria-hidden="true" viewBox="0 0 32 32">
+          <path
+            d="M16 2v4m0 20v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3"
+            fill="none"
+            stroke="#ffdc73"
+            stroke-width="2.5"
+            stroke-linecap="round"
+          />
+          <circle cx="16" cy="16" r="7" fill="#ffd05a" />
+        </svg>
+      </button>
+      <a class="studio" lang="zh" href="/?lang=zh" aria-label="返回蝶屿工作室" title="返回蝶屿工作室"
+        ><img src="assets/butterfly.png" width="30" height="30" alt=""
+      /></a>
+      <a
+        class="studio"
+        lang="en"
+        href="/?lang=en"
+        aria-label="Back to Papilisle Studio"
+        title="Back to Papilisle Studio"
+        ><img src="assets/butterfly.png" width="30" height="30" alt=""
+      /></a>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="wrap stage">
+          <div class="intro">
+            <p class="kicker">
+              <span lang="en">Photo &amp; video privacy editor</span
+              ><span lang="zh">轻遮 · 照片和视频隐私编辑</span>
+            </p>
+            <h1>
+              <span lang="en">Share the moment.<br /><em>Keep the rest private.</em></span
+              ><span lang="zh">分享画面，<br /><em>藏好隐私。</em></span>
+            </h1>
+            <p class="lead" lang="en">
+              Cover faces, license plates and private text in photos and videos, and remove location data before
+              you share. Everything is processed on your iPhone.
+            </p>
+            <p class="lead" lang="zh">
+              分享照片和视频前，遮住人脸、车牌和敏感文字，清除照片里的位置信息。所有处理都在你的 iPhone 上完成。
+            </p>
+            <a class="action" href="#features"
+              ><span lang="en">See what it does</span><span lang="zh">了解功能</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-7-7 7 7 7-7" /></svg>
+            </a>
+            <p class="release">
+              <span lang="en">iPhone · iOS 18 or later · No account needed</span
+              ><span lang="zh">支持 iPhone · iOS 18 或更高版本 · 无需注册</span>
+            </p>
+          </div>
+          <div class="photo" role="img" aria-labelledby="photo-en photo-zh">
+            <span class="sr-only" id="photo-en" lang="en"
+              >Illustration: a street photo with the person’s face and the car’s license plate masked</span
+            >
+            <span class="sr-only" id="photo-zh" lang="zh">示意图：街景照片中的人脸和车牌已被遮挡</span>
+            <div class="wall"></div>
+            <div class="window"></div>
+            <div class="person"><div class="body"></div><div class="face"></div></div>
+            <div class="car"><div class="cabin"></div><div class="chassis"><div class="plate"></div></div><i class="wheel left"></i><i class="wheel right"></i></div>
+            <span class="tag face-tag" aria-hidden="true"
+              ><span lang="en">Face</span><span lang="zh">人脸</span></span
+            >
+            <span class="tag plate-tag" aria-hidden="true"
+              ><span lang="en">License plate</span><span lang="zh">车牌</span></span
+            >
+            <span class="tag gps-tag" aria-hidden="true"
+              ><span lang="en">Location removed</span><span lang="zh">已清除位置</span></span
+            >
+          </div>
+        </div>
+      </section>
+
+      <section class="wrap features" id="features">
+        <p class="kicker"><span lang="en">Features</span><span lang="zh">功能</span></p>
+        <h2 lang="en">Check before you share</h2>
+        <h2 lang="zh">分享之前，先检查一遍</h2>
+        <p lang="en">
+          CloakEdit suggests what to cover, and you decide. Review every mask and export a copy. Your originals
+          stay unchanged.
+        </p>
+        <p lang="zh">轻遮先给出遮挡建议，由你决定遮哪些。逐项复核后再导出副本，原片保持不变。</p>
+        <div class="cards">
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="3" />
+              <circle cx="9" cy="10" r="2.5" />
+              <path d="M2 17l5-4 4 3 4-5 7 6" />
+            </svg>
+            <h3><span lang="en">Photos</span><span lang="zh">照片</span></h3>
+            <p lang="en">
+              Find faces, license plates, ID numbers, QR codes and other private text automatically, or tap a person
+              or object to select it. Cover them with blur, mosaic, a solid color or an emoji, then fine-tune with a
+              brush or shapes.
+            </p>
+            <p lang="zh">
+              自动找出人脸、车牌、证件号码、二维码和其他敏感文字，也可以点一下人物或物品直接选中。用模糊、马赛克、实色或表情遮住，再用画笔和形状细调。
+            </p>
+            <ul lang="en">
+              <li>View EXIF details and remove location data from the copy</li>
+              <li>Add a text or logo watermark</li>
+              <li>Edit several photos and sync masks for the same subject</li>
+            </ul>
+            <ul lang="zh">
+              <li>查看 EXIF 信息，从副本中清除位置</li>
+              <li>添加文字或标志水印</li>
+              <li>多张照片一起编辑，同一主体的遮挡可跨图同步</li>
+            </ul>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="2" y="5" width="15" height="14" rx="3" />
+              <path d="m17 10 5-3v10l-5-3" />
+            </svg>
+            <h3><span lang="en">Videos</span><span lang="zh">视频</span></h3>
+            <p lang="en">
+              Scan a whole video for faces, plates and text. Masks follow people and objects as they move, and you
+              can adjust each track on the timeline.
+            </p>
+            <p lang="zh">全片扫描人脸、车牌和文字，遮挡会跟着人物和物体移动。每条轨道都可以在时间线上调整。</p>
+            <ul lang="en">
+              <li>Get a reminder about parts that haven’t been scanned yet</li>
+              <li>Track a mask you drew yourself</li>
+              <li>Export MP4, MOV, GIF or Live Photos</li>
+            </ul>
+            <ul lang="zh">
+              <li>还没扫描到的片段会提醒你检查</li>
+              <li>手动画的遮挡也能跟随物体移动</li>
+              <li>导出 MP4、MOV、GIF 或实况照片</li>
+            </ul>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <rect x="3" y="3" width="8" height="8" rx="2" />
+              <rect x="13" y="3" width="8" height="8" rx="2" />
+              <rect x="3" y="13" width="8" height="8" rx="2" />
+              <path d="m14 17 2 2 4-4" />
+            </svg>
+            <h3><span lang="en">Frames from video</span><span lang="zh">视频抽帧</span></h3>
+            <p lang="en">
+              Jump to the next sharp frame, or pick frames by count, interval or scene. Skip blinks and
+              near-duplicates, then export masked JPEGs.
+            </p>
+            <p lang="zh">一键跳到下一张清晰画面，也可以按张数、间隔或场景批量选帧，过滤闭眼和相似画面，再导出已遮挡的 JPEG。</p>
+          </article>
+          <article class="card">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" />
+              <path d="M4 21a8 8 0 0 1 16 0" />
+              <rect x="15" y="13" width="7" height="6" rx="1.5" />
+              <path d="M16.5 13v-1.5a2 2 0 0 1 4 0V13" />
+            </svg>
+            <h3><span lang="en">People you choose</span><span lang="zh">记住的人物</span></h3>
+            <p lang="en">
+              Always show yourself, always mask a child. With their permission, save a face template so new scans
+              follow your choice. It stays in this iPhone’s Keychain, and no photo is saved with it.
+            </p>
+            <p lang="zh">
+              自己总是保留，孩子总是遮住。征得本人同意后保存人脸特征，之后扫描会按你的偏好处理。特征只保存在这台
+              iPhone 的钥匙串中，不另存照片。
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="privacy">
+        <div class="wrap split">
+          <div>
+            <p class="kicker"><span lang="en">Privacy</span><span lang="zh">隐私保护</span></p>
+            <h2 lang="en">Your photos never<br />leave your iPhone.</h2>
+            <h2 lang="zh">照片和视频<br />不离开你的 iPhone。</h2>
+          </div>
+          <div>
+            <p lang="en">
+              No account, ads, tracking or analytics. Detection and editing run on your device, and CloakEdit
+              doesn’t collect any data. Saved face templates stay in this device’s Keychain and are never
+              synced or uploaded.
+            </p>
+            <p lang="zh">
+              无需注册，没有广告、追踪或统计分析。识别和编辑都在本机完成，轻遮不收集任何数据。保存的人脸特征只存放在本机钥匙串中，不会同步或上传。
+            </p>
+            <a class="link" href="privacy/"
+              ><span lang="en">Read the privacy policy</span><span lang="zh">阅读隐私政策</span> →</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <section id="support" class="wrap split">
+        <div>
+          <p class="kicker"><span lang="en">Support</span><span lang="zh">使用支持</span></p>
+          <h2 lang="en">How can we help?</h2>
+          <h2 lang="zh">需要帮助？</h2>
+          <a class="link" href="mailto:papilisle@gmail.com">papilisle@gmail.com ↗</a>
+        </div>
+        <div>
+          <p lang="en">
+            For a bug report, include your app version, system version and steps to reproduce the issue. GitHub
+            issues are public. Please leave out personal details and private photos or videos.
+          </p>
+          <p lang="zh">
+            反馈故障时，请附上应用版本、系统版本和重现步骤。GitHub 上的问题会公开显示，请勿附上个人信息或私人照片、视频。
+          </p>
+          <a class="link" href="https://github.com/papilisle/cloakedit/issues"
+            ><span lang="en">View GitHub issues</span><span lang="zh">查看 GitHub 上的问题</span> ↗</a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="#top"
+        ><img src="assets/cloakedit.webp" width="32" height="32" alt="" /><span>CloakEdit</span></a
+      >
+      <div class="links">
+        <a href="privacy/"><span lang="en">Privacy policy</span><span lang="zh">隐私政策</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          ><span lang="en">Terms of use</span><span lang="zh">使用条款</span> ↗</a
+        >
+        <a
+          class="studio"
+          lang="zh"
+          href="/?lang=zh"
+          aria-label="© 2026 Papilisle · 返回蝶屿工作室"
+          title="返回蝶屿工作室"
+          ><img src="assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a
+        >
+        <a
+          class="studio"
+          lang="en"
+          href="/?lang=en"
+          aria-label="© 2026 Papilisle · Back to Papilisle Studio"
+          title="Back to Papilisle Studio"
+          ><img src="assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

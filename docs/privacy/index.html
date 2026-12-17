@@ -1,0 +1,446 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CloakEdit Privacy Policy</title>
+    <meta
+      name="description"
+      content="CloakEdit processes photos and videos on your iPhone and doesn't collect any data. Read how saved face templates, purchases and feedback are handled."
+    />
+    <link rel="canonical" href="https://papilisle.com/cloakedit/privacy/" />
+    <link rel="icon" href="../assets/cloakedit.webp" />
+    <link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <script>
+      const choice = new URLSearchParams(location.search).get("lang");
+      if (choice === "zh" || (choice !== "en" && navigator.language.startsWith("zh"))) {
+        document.documentElement.lang = "zh";
+        document.title = "轻遮隐私政策";
+        document.querySelector('meta[name="description"]').content =
+          "轻遮在 iPhone 本机处理照片和视频，不收集任何数据。了解人脸特征、购买和反馈信息如何处理。";
+      }
+
+      // Resolve the shared studio preference before the first paint.
+      const themeKey = "papilisle.theme";
+      const systemTheme = matchMedia("(prefers-color-scheme: dark)");
+      let preference;
+      function readPreference() {
+        try {
+          preference = localStorage.getItem(themeKey);
+        } catch {
+          // Storage is optional. Keep any selection made on this page.
+        }
+      }
+      function applyPalette() {
+        const dark = preference === "dark" || (preference !== "light" && systemTheme.matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+        document.querySelector('meta[name="theme-color"]').content = dark ? "#0e1126" : "#ffffff";
+        return dark;
+      }
+      readPreference();
+      applyPalette();
+    </script>
+    <link rel="stylesheet" href="../site.css?v=1" />
+    <script defer src="../site.js?v=1"></script>
+  </head>
+  <body id="top">
+    <header class="wrap">
+      <a class="brand" href="../"
+        ><img src="../assets/cloakedit.webp" width="44" height="44" alt="" /><span>CloakEdit</span></a
+      >
+      <nav>
+        <a href="../#features"><span lang="en">Features</span><span lang="zh">功能</span></a>
+        <a href="../#privacy"><span lang="en">Privacy</span><span lang="zh">隐私</span></a>
+        <a href="../#support"><span lang="en">Support</span><span lang="zh">支持</span></a>
+      </nav>
+      <div class="language">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="10" />
+          <ellipse cx="12" cy="12" rx="4.5" ry="10" />
+          <path d="M2 12h20" />
+        </svg>
+        <a href="?lang=zh" hreflang="zh" class="switch-zh" lang="zh">中文</a>
+        <a href="?lang=en" hreflang="en" class="switch-en" lang="en">English</a>
+      </div>
+      <button type="button" id="theme" hidden>
+        <span class="sr-only" lang="zh">深色模式</span><span class="sr-only" lang="en">Dark mode</span>
+        <svg class="day" aria-hidden="true" viewBox="0 0 32 32">
+          <path
+            d="M20 3Q12 10 18 18Q23 23 29 20A13 13 0 1 1 20 3Z"
+            fill="#5866f0"
+            stroke="#2f3ab0"
+            stroke-width="1.6"
+            stroke-linejoin="round"
+          />
+          <path d="M24 3Q25 9 30 10Q25 11 24 16Q23 11 18 10Q23 9 24 3" fill="#ffbb17" />
+        </svg>
+        <svg class="night" aria-hidden="true" viewBox="0 0 32 32">
+          <path
+            d="M16 2v4m0 20v4M2 16h4m20 0h4M6 6l3 3m14 14 3 3M6 26l3-3M23 9l3-3"
+            fill="none"
+            stroke="#ffdc73"
+            stroke-width="2.5"
+            stroke-linecap="round"
+          />
+          <circle cx="16" cy="16" r="7" fill="#ffd05a" />
+        </svg>
+      </button>
+      <a class="studio" lang="zh" href="/?lang=zh" aria-label="返回蝶屿工作室" title="返回蝶屿工作室"
+        ><img src="../assets/butterfly.png" width="30" height="30" alt=""
+      /></a>
+      <a
+        class="studio"
+        lang="en"
+        href="/?lang=en"
+        aria-label="Back to Papilisle Studio"
+        title="Back to Papilisle Studio"
+        ><img src="../assets/butterfly.png" width="30" height="30" alt=""
+      /></a>
+    </header>
+    <main class="wrap policy">
+      <article lang="en" id="english">
+        <h1>CloakEdit Privacy Policy</h1>
+        <p class="meta">Updated December 17, 2026 · Papilisle</p>
+        <p class="summary">
+          <strong>CloakEdit doesn’t collect any data.</strong> There is no account, advertising, tracking or
+          analytics. Photos and videos are analyzed and edited on your iPhone and are never uploaded by
+          CloakEdit. We don’t receive your media, your face templates or information about how you use the app.
+        </p>
+
+        <h2>Photos and videos</h2>
+        <p>
+          You choose the photos and videos to edit with the system picker or from Files. CloakEdit keeps working
+          copies and your edits in its own storage on this device so you can return to a project. Your originals
+          in Photos and Files are not changed. Removing a project deletes its copies and edits from CloakEdit.
+        </p>
+        <p>
+          Detection of faces, people, license plates, documents, codes and text uses Apple’s Vision framework
+          and models bundled with the app. All processing runs on the device, and no media is downloaded or
+          sent elsewhere for analysis.
+        </p>
+        <p>
+          CloakEdit asks for permission to add items to your photo library only when you save an export. It does
+          not request access to read your whole library.
+        </p>
+
+        <h2>Location and other metadata</h2>
+        <p>
+          CloakEdit reads metadata such as EXIF and location in the photos you open so you can review it and
+          remove it from the exported copy. If you choose to open a photo’s location in a map app, the
+          coordinates are passed to the map service you select, and that service’s privacy policy applies.
+        </p>
+
+        <h2>Face detection and saved people</h2>
+        <p>
+          CloakEdit finds faces on the device to suggest masks. Detection locates faces in an image. It does not
+          identify who someone is.
+        </p>
+        <p>
+          The optional <strong>People on this device</strong> feature lets you choose to always mask or always
+          show a particular person. Only save people who have agreed to it. When you save someone, CloakEdit
+          stores the following in the <strong>iOS Keychain</strong> on this device:
+        </p>
+        <ul>
+          <li>
+            a <strong>face template</strong>, a set of numbers calculated from the face that is used to recognize
+            the same face in your later scans;
+          </li>
+          <li>the nickname you enter; and</li>
+          <li>your masking preference for that person.</li>
+        </ul>
+        <p>
+          No photo, thumbnail or link to the original image is saved with the template. Keychain items are
+          encrypted by iOS and set to be readable only while this device is unlocked. They are not synced through
+          iCloud Keychain and cannot be restored to a different device from a backup.
+        </p>
+        <p>
+          Face templates are used only to compare faces in the photos and videos you scan with the people you
+          saved, on this device. They are never sent to us or to anyone else, and they are not used for
+          advertising, profiling, identifying unknown people or any other purpose.
+        </p>
+        <p>
+          Saved people remain until you delete them. Delete one person or everyone under
+          <strong>Settings → People on this device</strong>. Edits you already made stay in place. iOS may keep
+          Keychain items after an app is deleted, so if you plan to remove CloakEdit, delete saved people in the
+          app first. Otherwise they may reappear if you reinstall the app on the same device.
+        </p>
+        <p>Face matching can be wrong. Uncertain matches stay masked, and you should review faces before exporting.</p>
+
+        <h2>App lock</h2>
+        <p>
+          If you turn on app lock, iOS checks your Face ID, Touch ID or device passcode. CloakEdit receives only
+          whether the check succeeded. It never receives your biometric data or passcode.
+        </p>
+
+        <h2>Settings and other local data</h2>
+        <p>
+          Your settings, saved colors, font choices, watermark templates and the daily count of free searches are
+          stored on this device. A watermark template can include text you type or a logo you import. Depending on
+          your device settings, iOS may include app data in your device backups.
+        </p>
+
+        <h2>Exporting and sharing</h2>
+        <p>
+          Exports are new copies. When you save a copy to Photos or share it, it goes to the destination you
+          select, which handles it under its own policy. Check for missed details before you share. Automatic
+          detection can miss things.
+        </p>
+
+        <h2>Purchases and subscriptions</h2>
+        <p>
+          CloakEdit is free to download. CloakEdit Pro unlocks more features through in-app purchases handled by
+          Apple. We never receive your payment details or Apple Account information. The app uses the product,
+          offer and transaction information provided by StoreKit on your device to show prices and unlock or
+          restore Pro.
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>Plan</th>
+              <th>Length</th>
+              <th>US price</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>CloakEdit Pro Monthly</td>
+              <td>1 month, auto-renewing</td>
+              <td>US$2.99 per month</td>
+            </tr>
+            <tr>
+              <td>CloakEdit Pro Yearly</td>
+              <td>1 year, auto-renewing</td>
+              <td>US$14.99 per year</td>
+            </tr>
+            <tr>
+              <td>CloakEdit Pro Lifetime</td>
+              <td>One-time purchase, no renewal</td>
+              <td>US$29.99</td>
+            </tr>
+          </tbody>
+        </table>
+        <ul>
+          <li>Prices in other regions are shown in the App Store in your local currency before you buy.</li>
+          <li>
+            Eligible customers can try the monthly or yearly plan free for 7 days. The trial is offered once per
+            subscription group, so switching plans doesn’t start a new one.
+          </li>
+          <li>
+            Payment is charged to your Apple Account when you confirm the purchase, or at the end of the free
+            trial.
+          </li>
+          <li>
+            Subscriptions renew automatically unless canceled at least 24 hours before the end of the current
+            period. Your account is charged for renewal within 24 hours before the period ends.
+          </li>
+          <li>
+            Manage or cancel subscriptions in <strong>Settings → [your name] → Subscriptions</strong> on your
+            device, or from <strong>Manage subscription</strong> in CloakEdit.
+          </li>
+          <li>Restore earlier purchases with <strong>Restore purchases</strong> in the app.</li>
+        </ul>
+        <p>
+          Use of the app is governed by Apple’s
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+            >Standard End User License Agreement</a
+          >.
+        </p>
+
+        <h2>Feedback</h2>
+        <p>
+          A feedback email draft includes your app and system versions, and you can review it before sending.
+          You can also create a feedback ZIP in Settings. It is built on this device and can contain a redacted
+          log of this session’s import, scan and export results, device and version details, and up to three
+          images you choose. CloakEdit never uploads it. You decide whether to attach it to an email or a GitHub
+          issue.
+        </p>
+        <p>
+          If you email us, we receive your email address and whatever you include, and use them only to respond.
+          Messages stay in our support inbox until deleted, and you can ask us to delete them.
+          <a href="https://github.com/papilisle/cloakedit/issues">GitHub issues</a> are public, so leave out
+          personal details and private photos or videos.
+        </p>
+
+        <h2>Other services</h2>
+        <p>
+          CloakEdit has no third-party advertising, analytics or tracking SDKs. Apple, the map service you open,
+          your email provider and the apps you share with handle data under their own privacy policies.
+        </p>
+
+        <h2>Children</h2>
+        <p>
+          CloakEdit doesn’t collect personal information from anyone, including children. Ask for permission
+          before saving someone’s face, and ask a parent or guardian for permission before saving a child.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this policy changes, we’ll update this page and the date above. Significant changes will also be
+          noted in the app’s release notes.
+        </p>
+
+        <h2>Contact</h2>
+        <p>
+          For privacy questions or requests, email
+          <a href="mailto:papilisle@gmail.com">papilisle@gmail.com</a>.
+        </p>
+      </article>
+
+      <article lang="zh" id="zh">
+        <h1>轻遮隐私政策</h1>
+        <p class="meta">更新于 2026 年 12 月 17 日 · Papilisle 蝶屿</p>
+        <p class="summary">
+          <strong>轻遮不收集任何数据。</strong>无需注册账号，没有广告、追踪或统计分析。照片和视频在你的 iPhone
+          本机分析和编辑，轻遮不会上传。我们不会收到你的照片、视频、人脸特征或使用情况。
+        </p>
+
+        <h2>照片和视频</h2>
+        <p>
+          你通过系统选择器或“文件”选择要编辑的照片和视频。为了方便继续编辑，轻遮会在本机的应用存储中保存工作副本和编辑内容。“照片”和“文件”中的原件不会被修改。移除项目会从轻遮中删除对应的副本和编辑。
+        </p>
+        <p>
+          人脸、人物、车牌、证件、二维码和文字的识别使用 Apple Vision 框架和随应用附带的模型，全部在本机运行，不会联网下载模型或发送素材进行分析。
+        </p>
+        <p>只有在你保存导出结果时，轻遮才会请求向相册添加内容的权限，不会请求读取整个相册。</p>
+
+        <h2>位置和其他元数据</h2>
+        <p>
+          轻遮会读取你打开的照片中的 EXIF 和位置等元数据，供你查看并从导出副本中清除。如果你选择在地图中打开照片位置，坐标会交给你选择的地图服务，适用该服务的隐私政策。
+        </p>
+
+        <h2>人脸检测与本机人物</h2>
+        <p>轻遮在本机查找人脸，以便给出遮挡建议。检测只确定画面中人脸的位置，不识别对方是谁。</p>
+        <p>
+          可选的<strong>“本机人物”</strong>功能可以让某个人总是被遮挡或总是保留。请只保存已经同意的人。保存人物时，轻遮会在本机的
+          <strong>iOS 钥匙串</strong>中保存：
+        </p>
+        <ul>
+          <li><strong>人脸特征</strong>：根据人脸计算出的一组数值，用于在之后的扫描中认出同一张脸；</li>
+          <li>你填写的昵称；</li>
+          <li>你为此人设置的遮挡偏好。</li>
+        </ul>
+        <p>
+          保存时不会另存照片、缩略图或原图链接。钥匙串中的内容由 iOS 加密，仅在本机解锁时可读取，不通过 iCloud
+          钥匙串同步，也无法通过备份恢复到其他设备。
+        </p>
+        <p>
+          人脸特征仅用于在本机比对你扫描的照片和视频与已保存的人物，绝不会发送给我们或任何第三方，也不会用于广告、用户画像、识别陌生人或其他任何用途。
+        </p>
+        <p>
+          已保存的人物会一直保留，直到你删除。你可以在<strong>“设置 → 本机人物”</strong>中删除单个人物或全部人物，已有编辑不受影响。删除应用后，iOS
+          可能仍保留钥匙串中的内容。如果打算删除轻遮，请先在应用内删除已保存的人物，否则在同一设备上重新安装后，这些人物可能再次出现。
+        </p>
+        <p>人脸比对可能出错。匹配不确定时会保持遮挡，导出前请复核人脸。</p>
+
+        <h2>应用锁</h2>
+        <p>开启应用锁后，由 iOS 验证面容 ID、触控 ID 或设备密码。轻遮只接收验证是否通过，不会获取生物识别数据或密码。</p>
+
+        <h2>设置和其他本机数据</h2>
+        <p>
+          设置、收藏的颜色、字体偏好、水印模板和每日免费查找次数都保存在本机。水印模板可能包含你输入的文字或导入的标志。根据你的设备设置，iOS
+          可能会在设备备份中包含应用数据。
+        </p>
+
+        <h2>导出与分享</h2>
+        <p>
+          导出的是新副本。保存到相册或分享时，副本会交给你选择的目标，由对方按各自的政策处理。自动识别可能遗漏，分享前请检查是否有漏遮。
+        </p>
+
+        <h2>购买与订阅</h2>
+        <p>
+          轻遮可免费下载。轻遮 Pro 通过 Apple 处理的 App 内购买解锁更多功能。我们不会收到你的付款信息或 Apple
+          账户信息。应用使用 StoreKit 在本机提供的商品、优惠和交易信息显示价格、解锁或恢复 Pro。
+        </p>
+        <table>
+          <thead>
+            <tr>
+              <th>方案</th>
+              <th>期限</th>
+              <th>美区价格</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>轻遮 Pro 月付</td>
+              <td>1 个月，自动续订</td>
+              <td>每月 US$2.99</td>
+            </tr>
+            <tr>
+              <td>轻遮 Pro 年付</td>
+              <td>1 年，自动续订</td>
+              <td>每年 US$14.99</td>
+            </tr>
+            <tr>
+              <td>轻遮 Pro 永久买断</td>
+              <td>一次性购买，不续订</td>
+              <td>US$29.99</td>
+            </tr>
+          </tbody>
+        </table>
+        <ul>
+          <li>其他地区的价格以购买前 App Store 显示的当地货币价格为准。</li>
+          <li>符合资格的用户可免费试用月付或年付方案 7 天。同一订阅组只提供一次试用，切换方案不会重新获得试用。</li>
+          <li>确认购买时，或免费试用结束时，费用从你的 Apple 账户扣除。</li>
+          <li>除非在当前周期结束前至少 24 小时取消，订阅会自动续订。续订费用在当前周期结束前 24 小时内扣除。</li>
+          <li>你可以在设备的<strong>“设置 → [你的姓名] → 订阅”</strong>中，或在轻遮的<strong>“管理订阅”</strong>中管理或取消订阅。</li>
+          <li>在应用内点“恢复购买”即可恢复以前的购买。</li>
+        </ul>
+        <p>
+          应用的使用受 Apple
+          <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">标准最终用户许可协议</a>约束。
+        </p>
+
+        <h2>意见反馈</h2>
+        <p>
+          反馈邮件草稿会附上应用版本和系统版本，发送前你可以检查和修改。你也可以在设置中生成反馈信息包。它在本机生成，可能包含本次使用中导入、扫描和导出结果的脱敏日志、设备和版本信息，以及你选择的最多
+          3 张图片。轻遮不会自动上传，是否附到邮件或 GitHub 问题中由你决定。
+        </p>
+        <p>
+          如果你给我们发邮件，我们会收到你的邮箱地址和邮件内容，仅用于回复你。邮件会保留在支持邮箱中直至删除，你可以要求我们删除。
+          <a href="https://github.com/papilisle/cloakedit/issues">GitHub 上的问题</a>公开可见，请勿附上个人信息或私人照片、视频。
+        </p>
+
+        <h2>其他服务</h2>
+        <p>
+          轻遮没有接入第三方广告、统计分析或追踪 SDK。Apple、你打开的地图服务、邮件服务商和你分享到的应用按各自的隐私政策处理数据。
+        </p>
+
+        <h2>儿童</h2>
+        <p>轻遮不收集任何人的个人信息，包括儿童。保存他人的人脸前请先征得本人同意，保存儿童的人脸前请先征得其父母或监护人同意。</p>
+
+        <h2>政策变更</h2>
+        <p>如本政策有变，我们会更新本页及上方日期。重要变更也会在应用的版本说明中注明。</p>
+
+        <h2>联系我们</h2>
+        <p>如有隐私问题或请求，请发邮件至 <a href="mailto:papilisle@gmail.com">papilisle@gmail.com</a>。</p>
+      </article>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="../"
+        ><img src="../assets/cloakedit.webp" width="32" height="32" alt="" /><span>CloakEdit</span></a
+      >
+      <div class="links">
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"
+          ><span lang="en">Terms of use</span><span lang="zh">使用条款</span> ↗</a
+        >
+        <a
+          class="studio"
+          lang="zh"
+          href="/?lang=zh"
+          aria-label="© 2026 Papilisle · 返回蝶屿工作室"
+          title="返回蝶屿工作室"
+          ><img src="../assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a
+        >
+        <a
+          class="studio"
+          lang="en"
+          href="/?lang=en"
+          aria-label="© 2026 Papilisle · Back to Papilisle Studio"
+          title="Back to Papilisle Studio"
+          ><img src="../assets/butterfly.png" width="24" height="24" alt="" />© 2026 Papilisle</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>
