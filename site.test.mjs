@@ -136,6 +136,6 @@ test("the screenshot viewer and topic links are in place", () => {
 
 test("advanced tools are described without plan names or prices", () => {
   const advanced = home.split('<section id="advanced"')[1].split("</section>")[0];
-  for (const text of ["魔法选中", "Magic select", "多图批量处理", "全片自动扫描", "智能选帧", "本机人物"]) assert.ok(advanced.includes(text), text);
+  for (const text of ["魔法选中", "Magic select", "多图批量处理", "视频剪辑与导出", "实况照片", "GIF", "Live Photo", "全片自动扫描", "智能选帧", "本机人物"]) assert.ok(advanced.includes(text), text);
   assert.equal(home.match(/\bPro\b|US\$|免费版|付费/g), null);
 });
