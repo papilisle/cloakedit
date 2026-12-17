@@ -16,9 +16,9 @@
       const choice = new URLSearchParams(location.search).get("lang");
       if (choice === "zh" || (choice !== "en" && navigator.language.startsWith("zh"))) {
         document.documentElement.lang = "zh";
-        document.title = "轻遮 CloakEdit — 分享照片和视频前，遮住隐私";
+        document.title = "匿影 CloakEdit — 分享照片和视频前，遮住隐私";
         document.querySelector('meta[name="description"]').content =
-          "轻遮在 iPhone 本机为照片和视频遮挡人脸、车牌和敏感文字，清除位置信息，复核后再导出副本。";
+          "匿影在 iPhone 本机为照片和视频遮挡人脸、车牌和敏感文字，清除位置信息，复核后再导出副本。";
       }
 
       // Resolve the shared studio preference before the first paint.
@@ -104,7 +104,7 @@
           <div class="intro">
             <p class="kicker">
               <span lang="en">Photo &amp; video privacy editor</span
-              ><span lang="zh">轻遮 · 照片和视频隐私编辑</span>
+              ><span lang="zh">匿影 · 照片和视频隐私编辑</span>
             </p>
             <h1>
               <span lang="en">Share the moment.<br /><em>Keep the rest private.</em></span
@@ -156,7 +156,7 @@
           CloakEdit suggests what to cover, and you decide. Review every mask and export a copy. Your originals
           stay unchanged.
         </p>
-        <p lang="zh">轻遮先给出遮挡建议，由你决定遮哪些。逐项复核后再导出副本，原片保持不变。</p>
+        <p lang="zh">匿影先给出遮挡建议，由你决定遮哪些。逐项复核后再导出副本，原片保持不变。</p>
         <div class="cards">
           <article class="card">
             <svg viewBox="0 0 24 24" aria-hidden="true">
@@ -254,7 +254,7 @@
               synced or uploaded.
             </p>
             <p lang="zh">
-              无需注册，没有广告、追踪或统计分析。识别和编辑都在本机完成，轻遮不收集任何数据。保存的人脸特征只存放在本机钥匙串中，不会同步或上传。
+              无需注册，没有广告、追踪或统计分析。识别和编辑都在本机完成，匿影不收集任何数据。保存的人脸特征只存放在本机钥匙串中，不会同步或上传。
             </p>
             <a class="link" href="privacy/"
               ><span lang="en">Read the privacy policy</span><span lang="zh">阅读隐私政策</span> →</a

@@ -1,4 +1,4 @@
-# CloakEdit support · 轻遮支持
+# CloakEdit support · 匿影支持
 
 [Website · 官网](https://papilisle.com/cloakedit/) · [Privacy policy · 隐私政策](https://papilisle.com/cloakedit/privacy/)
 
