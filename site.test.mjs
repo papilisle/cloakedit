@@ -69,6 +69,12 @@ test("the policy explains face templates in the Keychain in both languages", () 
   assert.match(zh, /绝不会发送给我们/);
 });
 
+test("the homepage says saved people keep only a small face thumbnail", () => {
+  assert.equal(home.match(/only a small face thumbnail/gi)?.length, 2);
+  assert.equal(home.match(/只另存一张小头像/g)?.length, 2);
+  assert.doesNotMatch(home, /no photo|不另存照片/i);
+});
+
 test("the policy lists the three Pro products with subscription terms", () => {
   for (const text of [en, zh]) {
     for (const price of ["US$2.99", "US$14.99", "US$29.99"]) assert.ok(text.includes(price), price);
