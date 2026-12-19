@@ -57,12 +57,14 @@ test("the policy states that no data is collected", () => {
 });
 
 test("the policy explains face templates in the Keychain in both languages", () => {
-  for (const pattern of [/face template/, /iOS Keychain/, /not synced through\s+iCloud Keychain/, /No photo/]) {
+  for (const pattern of [/face template/, /iOS Keychain/, /not synced through\s+iCloud Keychain/, /Apart from that thumbnail/]) {
     assert.match(en, pattern);
   }
   for (const pattern of [/人脸特征/, /iOS 钥匙串/, /不通过 iCloud\s+钥匙串同步/, /不会另存照片/]) {
     assert.match(zh, pattern);
   }
+  assert.match(en, /face thumbnail/);
+  assert.match(zh, /人脸小头像/);
   assert.match(en, /never sent to us/);
   assert.match(zh, /绝不会发送给我们/);
 });
