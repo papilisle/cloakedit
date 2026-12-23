@@ -149,3 +149,9 @@ test("advanced tools are described without plan names or prices", () => {
   for (const text of ["魔法选中", "Magic select", "多图批量处理", "视频剪辑与导出", "实况照片", "GIF", "Live Photo", "全片自动扫描", "智能选帧", "本机人物"]) assert.ok(advanced.includes(text), text);
   assert.equal(home.match(/\bPro\b|US\$|免费版|付费/g), null);
 });
+
+test("the homepage offers the App Store link and its QR code", () => {
+  assert.equal(home.match(/href="https:\/\/apps\.apple\.com\/app\/id6846910376"/g)?.length, 2);
+  assert.match(home, /<img src="assets\/app-store-qr\.svg"/);
+  for (const text of ["去 App Store 下载", "Get it on the App Store", "扫码下载", "Scan to download"]) assert.ok(home.includes(text), text);
+});

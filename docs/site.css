@@ -952,3 +952,54 @@ footer .links {
     border-radius: 18px;
   }
 }
+
+/* App Store download: button and QR code in the hero */
+.get {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin-top: 30px;
+}
+.get .action {
+  margin-top: 0;
+}
+.get .link {
+  margin: 14px 0 0 26px;
+}
+.qr {
+  margin: 0;
+  text-align: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.qr img {
+  display: block;
+  margin: 0 auto 6px;
+  border-radius: 14px;
+  box-shadow: 0 0 0 1px var(--line);
+}
+@media (max-width: 950px) {
+  .get {
+    gap: 16px;
+  }
+  .qr img {
+    width: 92px;
+    height: 92px;
+  }
+}
+@media (max-width: 760px) {
+  .get {
+    display: block;
+    margin-top: 22px;
+  }
+  .get .action {
+    margin-inline: auto;
+  }
+  .get .link {
+    margin-left: 0;
+  }
+  /* A phone can't scan its own screen, so the button is enough here. */
+  .get .qr {
+    display: none;
+  }
+}

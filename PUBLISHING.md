@@ -33,4 +33,6 @@ the browser language decides.
 The homepage uses the `papilisle.theme` preference shared with the studio
 homepage. Test both the system default and a manual override.
 
-Verify the App Store listing before adding a download link.
+The download button and QR code (`docs/assets/app-store-qr.svg`) both point to
+<https://apps.apple.com/app/id6846910376>. The link has no country code, so
+Apple opens each visitor's own store. The studio homepage uses the same QR file.

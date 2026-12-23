@@ -1,6 +1,6 @@
 # CloakEdit support · 匿影支持
 
-[Website · 官网](https://papilisle.com/cloakedit/) · [Privacy policy · 隐私政策](https://papilisle.com/cloakedit/privacy/)
+[App Store](https://apps.apple.com/app/id6846910376) · [Website · 官网](https://papilisle.com/cloakedit/) · [Privacy policy · 隐私政策](https://papilisle.com/cloakedit/privacy/)
 
 ## English
 
